@@ -1,1 +1,5 @@
-Welcome to the doubleu_for_wiki wiki!
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
