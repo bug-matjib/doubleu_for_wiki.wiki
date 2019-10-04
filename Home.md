@@ -1,33 +1,3 @@
-```ruby
-  def foo
-    puts 'bar'
-  end
-```
-
-
-title
-=====
-
-title2
-------
-
-# H1
-## H2
-
-
-***
-> 1
->> 2
->>> 3
-
-* 1
-* 2
-* 3
-
-1. 1
-1. 2
-1. 3
-
-`123`
-_123_ 
-**123**
+* React.js
+* React Hooks
+* Redux
